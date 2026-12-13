@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THALASSA</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!--
+    사용자: 게임 소개 페이지를 확인하는 유저
+    목적: 게임 소개와 사전 예약 페이지를 유저에게 제시
+    핵심 행동: 사전 예약 페이지 선택 유도
+    정보 순서: 소개>기능>방법>세션 설정
+    -->
+  <header class="site-header">
+  <div class="header-inner">
+  <h1 class="sidebar-title"><img src="assets/images/title_s.png" alt="THALASSA" class="sidebar-logo"></h1>
+  
+
+  <button id="menu-toggle" 
+          class="menu-toggle" 
+          type="button" 
+          aria-controls="main-nav" 
+          aria-expanded="false">메뉴 열기</button>
+  <a class="sidebar-cta" href="#subscribe"><span aria-hidden="true">✦</span> 사전예약</a>
+  <nav id="main-nav" class="main-nav" aria-label="주요 메뉴">
+    <a href="#hero">홈</a>
+    <a href="#world">세계관</a>
+    <a href="#about">게임 소개</a>
+    <a href="#explorer">탐사자</a><a href="#features">공명자</a><a href="#boss">원초체</a>
+    <a href="#character-reservation">캐릭터 선점하기</a>
+    <a href="#subscribe">사전예약 소식 받기</a>
+  </nav>
+  <div class="sidebar-bgm">
+    <p>BGM</p>
+    <audio src="assets/Ael Thara Nai.mp3" controls autoplay loop></audio>
+  </div>
+  </div>
+  </header>
+  
+  <main>
+    
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <p class="section-kicker">A NEW WORLD AWAITS</p>
+        <img src="assets/images/title_s.png" alt="THALASSA" class="main-title-logo">
+        <h2>두 세계의 경계, 새로운 운명이 시작된다.</h2>
+        <p>당신의 공명자를 선택하고 새로운 여정을 준비하세요.</p>
+        <div class="hero-actions"><a class="gold-link" href="#subscribe">사전예약 하기</a><a class="outline-link" href="#character-reservation">캐릭터 선점하기</a></div>
+      </div>
+      <a class="hero-scroll" href="#world">세계관 탐험 ↓</a>
+    </section>
+    <section id="world" class="promo-section">
+      <p class="section-kicker">01 / WORLD</p><h2>서로 다른 세계, 하나의 운명</h2>
+      <div class="collapse-banner"><p class="section-kicker">THE COLLAPSE</p><h3>모든 세계의 경계가 무너진다</h3><p>고대 문명의 초월 실험 이후 서로 다른 세계가 충돌하기 시작했다.</p></div><div class="world-grid">
+        <article class="world-card arcadia"><div><p class="section-kicker">ARCADIA</p><h3>아르카디아</h3><p>생명의 비정상적인 진화</p></div></article>
+        <article class="world-card aether"><div><p class="section-kicker">AETHER</p><h3>에테르</h3><p>시공간 왜곡과 차원의 충돌</p></div></article>
+      <article class="world-card nereia"><div><p class="section-kicker">NEREIA</p><h3>네레이아</h3><p>심해의 거대 생명체가 깨어난다.</p></div></article><article class="world-card aurel"><div><p class="section-kicker">AUREL RUINS</p><h3>아우렐 유적</h3><p>초월 에너지 폭주와 대붕괴의 시작.</p></div></article></div>
+    </section>
+
+    <section id="explorer" class="promo-section"><p class="section-kicker">02 / EXPLORER</p><h2>붕괴의 근원을 찾아서</h2><p>탐사자는 공명 코어를 통해 고대 존재의 힘을 장비에 동기화한다.</p><div class="explorer-grid"><figure><img src="assets/images/player_01.webp" alt="탐사자 장비와 외형"><figcaption>EXPLORER / 탐사 장비</figcaption></figure><figure><img src="assets/images/player_02.webp" alt="탐사단"><figcaption>EXPEDITION / 탐사단</figcaption></figure></div></section><section id="features">
+      <p class="section-kicker">03 / RESONANCE</p><h2>당신의 공명자를 선택하라</h2>
+  <div class="tabs" role="tablist" aria-label="기능 선택">
+    
+    <button
+      id="tab-audience"
+      class="tab"
+      type="button"
+      role="tab"
+      aria-selected="false"
+      aria-controls="feature-audience"
+      data-target="feature-audience">
+      NYRA
+  </button>
+    
+  <button 
+      id="tab-practice"
+      class="tab is-active"
+      type="button"
+      role="tab"
+      aria-selected="true"
+      aria-controls="feature-practice"
+      data-target="feature-practice">
+      NULL_7
+  </button>
+
+
+
+  <button
+      id="tab-feedback"
+      class="tab"
+      type="button"
+      role="tab"
+      aria-selected="false"
+      aria-controls="feature-feedback"
+      data-target="feature-feedback">
+      SILEX
+  </button>
+
+    <button
+      id="tab-feedback2"
+      class="tab"
+      type="button"
+      role="tab"
+      aria-selected="false"
+      aria-controls="feature-feedback2"
+      data-target="feature-feedback2">
+      VARKAN
+  </button>
+
+  </div>
+
+  <div
+    id="feature-audience"
+    class="panel"
+    role="tabpanel"
+    aria-labelledby="tab-audience"
+    hidden>
+  <video src="assets/images/nyra_02.mp4" autoplay muted loop playsinline></video>
+   <div class="character-intro"><h3>NYRA</h3>
+    <p class="character-info"><strong>소속:</strong> 아르카디아 <span class="character-separator">|</span> <strong>능력:</strong> 자연과 생명</p>
+    <p>고대 세계수의 의지에서 태어난 신비로운 수호자. 생명의 기운을 자유롭게 다루며, 황폐해진 대지를 되살리는 힘을 지녔다. 세계의 균형이 무너질 때 모습을 드러낸다.</p>
+    <p class="character-quote"><strong>한마디:</strong> “생명이 존재하는 한, 희망은 사라지지 않아.”</p>
+  </div>
+  </div>
+
+
+  <div
+    id="feature-practice"
+    class="panel is-active"
+    role="tabpanel"
+    aria-labelledby="tab-practice">
+  <video src="assets/images/null_7_02.mp4" autoplay muted loop playsinline></video>
+   <div class="character-intro"><h3>NULL_7</h3>
+    <p class="character-info"><strong>소속:</strong> 에테르 <span class="character-separator">|</span> <strong>능력:</strong> 시공간과 중력</p>
+    <p>멸망한 고대 문명의 마지막 실험체. 감정을 잃은 채 수천 년을 떠돌며 차원의 균열을 감시해 왔다. 세계의 진실을 알고 있지만, 그 목적은 누구도 알지 못한다.</p>
+    <p class="character-quote"><strong>한마디:</strong> “예측된 미래에 너의 존재는 없다.”</p>
+  </div>
+  </div>
+
+
+  <div
+    id="feature-feedback"
+    class="panel"
+    role="tabpanel"
+    aria-labelledby="tab-feedback"
+    hidden>
+  <video src="assets/images/silex.mp4" autoplay muted loop playsinline></video>
+   <div class="character-intro"><h3>SILEX</h3>
+    <p class="character-info"><strong>소속:</strong> 아르카디아 <span class="character-separator">|</span> <strong>능력:</strong> 빛과 수정</p>
+    <p>순수한 빛과 결정체가 융합되어 탄생한 초월적 존재. 빛을 굴절시켜 환영을 만들어 내며, 수많은 수정 파편으로 적을 제압한다. 완벽한 질서를 추구한다.</p>
+    <p class="character-quote"><strong>한마디:</strong> “모든 거짓은 빛 앞에서 부서진다.”</p>
+  </div>
+  </div>
+
+  <div
+    id="feature-feedback2"
+    class="panel"
+    role="tabpanel"
+    aria-labelledby="tab-feedback2"
+    hidden>
+  <video src="assets/images/varkan.mp4" autoplay muted loop playsinline></video>
+   <div class="character-intro"><h3>VARKAN</h3>
+    <p class="character-info"><strong>소속:</strong> 에테르 <span class="character-separator">|</span> <strong>능력:</strong> 용암과 암석</p>
+    <p>고대 전쟁에서 봉인되었던 전설의 전사. 몸속에 끓어오르는 용암의 힘을 품고 있으며, 압도적인 완력으로 모든 장애물을 파괴한다. 거친 외형과 달리 자신이 인정한 동료는 끝까지 지킨다.</p>
+    <p class="character-quote"><strong>한마디:</strong> “내가 지나간 자리엔 재만 남는다.”</p>
+  </div>
+  </div>
+
+</section>
+    <section id="boss" class="promo-section"><p class="section-kicker">04 / PRIMORDIAL</p>
+      <h2>잊혀진 존재들의 귀환</h2>
+      <div class="boss-buttons" aria-label="원초체 선택">
+      <button type="button" class="boss-button" data-boss="null_7" aria-pressed="true">
+      <img src="assets/images/null_7_icon.webp" alt="">NULL_7</button>
+      <button type="button" class="boss-button" data-boss="seris" aria-pressed="false">
+      <img src="assets/images/seris_icon.webp" alt="">SERIS</button>
+      <button type="button" class="boss-button" data-boss="vael" aria-pressed="false">
+      <img src="assets/images/vael_icon.webp" alt="">VAEL</button>
+      <button type="button" class="boss-button" data-boss="varkan" aria-pressed="false">
+      <img src="assets/images/varkan_icon.webp" alt="">VARKAN</button>
+      <button type="button" class="boss-button" data-boss="nyra" aria-pressed="false">
+      <img src="assets/images/nyra_icon.webp" alt="">NYRA</button></div>
+      <article class="boss-panel" id="boss-null_7">
+      <img src="assets/images/null_7_01.webp" alt="NULL_7 원초체">
+      <h3>NULL_7 — 붕괴한 초월자</h3></article>
+      <article class="boss-panel" id="boss-seris" hidden>
+      <img src="assets/images/seris_01.webp" alt="SERIS 원초체">
+      <h3>SERIS — 천의 집행자</h3></article>
+      <article class="boss-panel" id="boss-vael" hidden>
+      <img src="assets/images/vael_01.webp" alt="VAEL 원초체">
+      <h3>VAEL — 기억의 관리자</h3></article>
+      <article class="boss-panel" id="boss-varkan" hidden>
+      <img src="assets/images/varkan_01.webp" alt="VARKAN 원초체">
+      <h3>VARKAN — 용암의 추종자 바르칸</h3></article>
+      <article class="boss-panel" id="boss-nyra" hidden>
+      <img src="assets/images/nyra_01.webp" alt="NYRA 원초체">
+      <h3>NYRA — 생명의 설계자</h3></article>
+    </section>
+<section id="about">
+      <p class="section-kicker">05 / GAMEPLAY</p><h2>미지의 세계를 경험하라</h2>
+        
+<div class="gameplay-slider" aria-label="게임 플레이 및 세계관 이미지">
+
+    <div class="gameplay-slide" id="gameplay-slide-1">
+        <img src="assets/images/gameplay_ss01.png" alt="천의 집행자 원초체 전투 화면">
+        <p>천의 집행자</p>
+    </div>
+
+    <div class="gameplay-slide" id="gameplay-slide-2" hidden>
+        <img src="assets/images/bg00.png" alt="튜토리얼 배경">
+        <p>튜토리얼 배경</p>
+    </div>
+
+    <div class="gameplay-slide" id="gameplay-slide-3" hidden>
+        <img src="assets/images/gameplay_ss02.png" alt="용암의 추종자 바르칸 원초체 전투 화면">
+        <p>불멸의 대장장이 바르칸</p>
+    </div>
+
+    <div class="gameplay-slide" id="gameplay-slide-4" hidden>
+        <img src="assets/images/gameplay_ss03.png" alt="해저의 수호자 원초체 전투 화면">
+        <p>해저의 수호자</p>
+    </div>
+
+    <div class="gameplay-slide" id="gameplay-slide-5" hidden>
+        <img src="assets/images/background_bg01.png" alt="에테르">
+        <p>에테르</p>
+    </div>
+
+    <div class="gameplay-slide" id="gameplay-slide-6" hidden>
+        <img src="assets/images/background_bg02.png" alt="아르카디아">
+        <p>아르카디아</p>
+    </div>
+
+    <div class="gameplay-slide" id="gameplay-slide-7" hidden>
+        <img src="assets/images/background_bg03.webp" alt="네레이아 — 침묵의 심해">
+        <p>네레이아 — 침묵의 심해</p>
+    </div>
+
+    <div class="gameplay-slide" id="gameplay-slide-8" hidden>
+        <img src="assets/images/background_bg04.webp" alt="아우렐 유적 — 잊혀진 문명의 심장">
+        <p>아우렐 유적 — 잊혀진 문명의 심장</p>
+    </div>
+
+    <div class="gameplay-slide" id="gameplay-slide-9" hidden>
+        <img src="assets/images/background_collapse.webp" alt="대붕괴 — 세계의 경계">
+        <p>대붕괴 — 세계의 경계</p>
+    </div>
+
+    <div class="gameplay-slider-controls">
+        <button type="button" id="gameplay-prev" aria-label="이전 스크린샷">이전</button>
+        <span id="gameplay-counter" aria-live="polite">1 / 9</span>
+        <button type="button" id="gameplay-next" aria-label="다음 스크린샷">다음</button>
+    </div>
+
+  </div>
+
+ </section>
+
+
+
+ <section id="steps"><p class="section-kicker">HOW TO RESERVE</p><h2>캐릭터 선점 방법</h2><ol class="guide-grid"><li><strong>01</strong>지역 · 공명자 선택</li><li><strong>02</strong>캐릭터명 중복 확인</li><li><strong>03</strong>선점 정보 확인 및 완료</li></ol></section>
+
+      <section id="character-reservation" aria-labelledby="reservation-title">
+        <div class="reservation-heading">
+          <p class="reservation-eyebrow">THALASSA / CHARACTER RESERVATION</p>
+          <h2 id="reservation-title">당신의 이름을 세계에 새겨라</h2>
+          <p>시작 지역과 공명자를 선택해 나만의 캐릭터를 선점하세요.</p>
+          <!-- <button type="button" id="openReserve">캐릭터 선점 시작하기</button> -->
+        </div>
+    
+        <!-- 복구 문장과 버튼 자리 -->
+        <div class="draft-notice" id="draft-notice">
+          <p id="draft-status" role="status" aria-live="polite"></p>
+          <button type="button" id="draft-discard" hidden>처음부터 입력하기</button>
+        </div>
+        <div id="reservePanel">
+          <div class="reserve-progress" aria-label="캐릭터 선점 진행 단계">
+            <div class="reserve-progress-item is-active"><span>1</span> 지역 · 캐릭터</div>
+            <div class="reserve-progress-item"><span>2</span> 캐릭터명</div>
+            <div class="reserve-progress-item"><span>3</span> 내용 확인</div>
+          </div>
+          <div class="reserve-inner">
+            <div class="reserve-step">
+              <p class="reserve-kicker">STEP 01 / 기본 정보</p>
+              <h3>어떤 캐릭터를 선점할까요?</h3>
+              <p class="reserve-help">지역과 공명자를 선택해 주세요.</p>
+              <fieldset class="reserve-fieldset">
+                <legend>시작 지역 <em>필수</em></legend>
+                <div class="reserve-choice-grid region-grid">
+                  <label class="reserve-choice"><input type="radio" name="region-choice" value="아르카디아"><span>아르카디아</span></label>
+                  <label class="reserve-choice"><input type="radio" name="region-choice" value="네레이아"><span>네레이아</span></label>
+                  <label class="reserve-choice"><input type="radio" name="region-choice" value="에테르"><span>에테르</span></label>
+                </div>
+              </fieldset>
+              <fieldset class="reserve-fieldset">
+                <legend>공명자 <em>필수</em></legend>
+                <div class="reserve-choice-grid guardian-grid">
+                  <label class="reserve-choice"><input type="radio" name="guardian-choice" value="NYRA"><span><video class="resonance-icon" src="assets/images/nyra_02.mp4#t=0.1" muted playsinline preload="auto" aria-hidden="true"></video>NYRA</span></label>
+                  <label class="reserve-choice"><input type="radio" name="guardian-choice" value="NULL_7"><span><video class="resonance-icon" src="assets/images/null_7_02.mp4#t=0.1" muted playsinline preload="auto" aria-hidden="true"></video>NULL_7</span></label>
+                  <label class="reserve-choice"><input type="radio" name="guardian-choice" value="SILEX"><span><video class="resonance-icon" src="assets/images/silex.mp4#t=0.1" muted playsinline preload="auto" aria-hidden="true"></video>SILEX</span></label>
+                  <label class="reserve-choice"><input type="radio" name="guardian-choice" value="VARKAN"><span><video class="resonance-icon" src="assets/images/varkan.mp4#t=0.1" muted playsinline preload="auto" aria-hidden="true"></video>VARKAN</span></label>
+                </div>
+              </fieldset>
+            </div>
+            <div class="reserve-step" hidden>
+              <p class="reserve-kicker">STEP 02 / 캐릭터명</p>
+              <h3>캐릭터명을 입력해 주세요.</h3>
+              <p class="reserve-help">10자 이내의 캐릭터명을 입력하고 중복 확인해 주세요.</p>
+              <label class="reserve-input-label" for="reserveNickname">캐릭터명 <em>필수</em></label>
+              <input type="text" id="reserveNickname" maxlength="10" placeholder="캐릭터명 입력" autocomplete="off">
+              <div class="reserve-name-info"><p id="nicknameMessage" aria-live="polite">중복 확인이 필요합니다.</p><span id="reserveNicknameCount">0 / 10</span></div>
+              <button type="button" id="checkNickname">중복 확인</button>
+            </div>
+            <div class="reserve-step" hidden>
+              <p class="reserve-kicker">STEP 03 / 내용 확인</p>
+              <h3>선점 정보를 확인해 주세요.</h3>
+              <p class="reserve-help">입력한 내용을 확인한 뒤 선점을 완료하세요.</p>
+              <div class="reserve-summary" id="reserveReview"><div id="reviewPortrait" class="resonance-banner"></div>
+                <p>시작 지역 <strong id="resultRegion"></strong></p>
+                <p>공명자 <strong id="resultGuardian"></strong></p>
+                <p>캐릭터명 <strong id="resultNickname"></strong></p>
+              </div>
+            </div>
+            <div class="reserve-step" hidden>
+              <p class="reserve-kicker">RESERVATION COMPLETE</p>
+              <h3>캐릭터 선점 완료!</h3>
+              <p class="reserve-help">선점이 완료되었습니다.</p>
+              <div class="reserve-summary"><div id="completePortrait" class="resonance-banner"></div>
+                <p>시작 지역 <strong id="completeRegion"></strong></p>
+                <p>공명자 <strong id="completeGuardian"></strong></p>
+                <p>캐릭터명 <strong id="completeNickname"></strong></p>
+              </div>
+              <button type="button" id="reserveCreateAnother">새 캐릭터 선점하기</button>
+              <button type="button" id="cancelReserve">현재 선점 취소하기</button>
+            </div>
+            <p id="reserveMessage" role="status" aria-live="polite"></p>
+            <div class="reserve-actions">
+              <button type="button" id="reserveBack" hidden>이전 단계</button>
+              <button type="button" id="reserveNext">다음 단계</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 선점 완료된 캐릭터 목록: 기존 페이지 구조와 디자인은 유지 -->
+      <section id="reservation-history" aria-labelledby="reservation-history-title">
+        <div class="reservation-history-heading">
+          <div>
+            <p class="reservation-eyebrow">MY RESERVATIONS</p>
+            <h2 id="reservation-history-title">내 캐릭터 선점 내역 <span id="reservationCount">0</span></h2>
+          </div>
+          <p>선점한 캐릭터와 취소 내역을 확인할 수 있습니다.</p>
+        </div>
+        <div class="plan-filters" role="group" aria-label="캐릭터 선점 내역 표시 범위">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">전체</button>
+          <button class="filter-button" type="button" data-filter="active" aria-pressed="false">선점 완료</button>
+          <button class="filter-button" type="button" data-filter="cancelled" aria-pressed="false">취소됨</button>
+        </div>
+        <div id="reservationCards" class="reservation-card-grid"></div>
+        <p id="reservationEmpty" class="reservation-empty">아직 선점한 캐릭터가 없습니다.</p>
+      </section>
+
+    <section id="subscribe" class="subscribe-card">
+  <p class="section-kicker">05 / PRE-REGISTRATION</p><h2>새로운 세계에서 만나요.</h2><p>THALASSA의 새로운 소식을 가장 먼저 만나보세요.</p>
+  <form id = "subscribe-form">
+    <label for="email">이메일</label>
+    <input type="email" id="email" name="email">
+    <button id = "subscribeButton" type="submit">사전예약 신청하기</button>
+  </form>
+  <p id = "subscribeMessage" aria-live="polite">
+    이메일을 입력한 뒤 신청해주세요.
+  </p>
+    </section>
+    <section id="event-practice">
+      <h2>테스트 플레이 참여</h2>
+
+      <div class = "event-grid">
+        <article class="event-card">
+          <h3>테스트 플레이 피드백 수집 동의</h3>
+          <label class="agree-row">
+            <input type="checkbox" id="agreeCheck">
+            테스트 플레이 피드백 수집에 동의합니다.
+    
+          </label>
+
+          <p id="agreeMessage" aria-live="polite">
+            동의 후 피드백을 작성할 수 있습니다.
+          </p>
+          <button id ="startButton" type="button" disabled>
+            테스트 의견 작성 시작하기
+          </button>
+        </article>
+        
+        
+      </div>
+    </section>
+
+    <dialog id = "recording-dialog" aria-labelledby="recording-title" aria-describedby="recording-description">
+      <h2 id="recording-title">테스트 피드백 작성 안내</h2>
+      <p id = "recording-description">사전에 테스트한 게임의 피드백을 작성할 수 있습니다. 지금은 조건만 설정하여 게임설문은 시작되지 않습니다.</p>
+      <div class = "dialog-actions">
+        <button id="recording-cancel" type="button">돌아가기</button>
+        <button id="recording-confirm" type="button">동의하고 피드백 작성 시작하기</button>
+      </div>
+    </dialog>
+
+    <section id = "training-flow" class="training-flow" hidden>
+      <h2>사전 테스트 피드백</h2>
+      <p class="progress" aria-label="실험 진행 단계">
+        <span class="progress_item">1.캐릭터명</span>
+        <span class="progress_item">2.플레이시간</span>
+        <span class="progress_item">3.확인</span>
+      </p>
+
+      <section class="step" data-step="1" hidden>
+        <h3>게임 테스트에 사용한 캐릭터명을 입력해 주세요.</h3>
+        <label for = "presentation-title">캐릭터명</label>
+        <input id = "presentation-title" type="text" placeholder="예: 김캐릭터" aria-describedby="title-error">
+        <p id="title-error" class="error-message" aria-live="polite"></p>
+        <button id = "title-next" type="button">플레이 시간 선택하기</button>
+      </section>
+
+      <section class="step" data-step="2" hidden>
+        <h3>게임 테스트 플레이에 소요한 시간을 선택해 주세요.</h3>
+        <label for="duration-range">플레이 시간</label>
+        <input id="duration-range" type="range" min="0" max="2" step="1" value="1">
+        <output id="duration-value" for="duration-range">30분</output>
+        <label><input type="checkbox" id="qna-option">로그인 횟수</label>
+        <fieldset id="qna-options" hidden>
+          <legend> 테스트 기간동안 총 로그인 횟수</legend>
+          <label><input type = "radio" name="qna-count" value="1">1회</label>
+          <label><input type = "radio" name="qna-count" value="2" checked>2회</label>
+          <label><input type = "radio" name="qna-count" value="3">3회이상</label>
+        </fieldset>
+        <div class="step-actions">
+          <button id ="option-prev" type="button">이전</button>
+          <button id ="option-next" type="button">내용 확인하기</button>
+        </div>
+      </section>
+
+      <section class="step" data-step="3" hidden>
+        <h3>입력한 내용을 확인해 주세요.</h3>
+        <div class="summary-list">
+          <div><span>캐릭터명</span><strong id="summary-title"></strong></div>
+          <div><span>테스트 시간</span><strong id="summary-duration"></strong></div>
+          <div><span>로그인 횟수</span><strong id="summary-qna"></strong></div>
+        </div>
+        <div class="step-actions">
+          <button id="summary-prev" type="button">수정하기</button>
+          <button id="finish-button" type="button">작성 완료하기</button>
+        </div>
+      </section>
+
+      <section class="step complete-step" data-step="4" hidden>
+        <h3>의견 작성이 완료되었습니다.</h3>
+        <p>설정한 내용을 확인했습니다. 필요하면 다시 작성할 수 있습니다.</p>
+        <button id="restart-button" type="button">다시 작성하기</button>
+      </section>
+
+    </section>
+
+
+  </main>
+
+
+  <footer>
+    <small>@2026 가상의게임 THALASSA 사전예약 페이지</small>
+  </footer>
+
+  <script src="script.js"></script>
+
+
+</body>
+
+</html>
